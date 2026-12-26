@@ -66,6 +66,6 @@ print(tok.decode(x[0].tolist()[len(ids):]))
 
 | file | size | what |
 |---|---|---|
-| Yib-55M.pt | 636 MB | state_dict + step + cfg (SFT4 step 800) |
+| Yib-55M.pt | 636 MB | [release v0.1](https://github.com/YibStudio/Yib/releases/download/v0.1/Yib-55M.pt) — state_dict + step + cfg (SFT4 step 800) |
 | tokenizer.json | 633 KB | ByteLevel BPE, vocab 8192 |
 | model.py | 8 KB | model definition + training script |
