@@ -1,6 +1,8 @@
-# Yib 55M
+# Yib
 
-[English](README.md) | [中文](README.zh.md)
+## Yib 55M
+
+[English](README.md) | 中文
 
 一个 55.59M 参数、仅 decoder 的语言模型，在中英文文本上从零训练。
 

@@ -1,6 +1,8 @@
-# Yib 55M
+# Yib
 
-[English](README.md) | [中文](README.zh.md)
+## Yib 55M
+
+English | [中文](README.zh.md)
 
 A 55.59M-parameter decoder-only language model trained from scratch on Chinese and English text.
 
