@@ -71,3 +71,12 @@ print(tok.decode(x[0].tolist()[len(ids):]))
 | Yib-55M.pt | 636 MB | [release v0.1](https://github.com/YibStudio/Yib/releases/download/v0.1/Yib-55M.pt) — state_dict + step + cfg（SFT4 step 800） |
 | tokenizer.json | 633 KB | ByteLevel BPE，词表 8192 |
 | model.py | 8 KB | 模型定义 + 训练脚本 |
+
+## 更多
+
+| 文件 | 说明 |
+|---|---|
+| [training-log.md](training-log.md) | 完整训练日志 E0–E7：10M → 20M → 55.6M，SFT1–SFT4，偏离记录与损失曲线 |
+| [use53-report.md](use53-report.md) | 53 条人工测试：通过率、分项统计、3 条否决项 |
+| [preflight-report.md](preflight-report.md) | 启动前只读检查（硬件、数据来源、待确认项） |
+| [cases_y1_sft4qa.json](cases_y1_sft4qa.json) | SFT4 在 53 条测试上的原始输出 |
