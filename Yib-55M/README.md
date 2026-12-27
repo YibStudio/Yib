@@ -71,3 +71,12 @@ print(tok.decode(x[0].tolist()[len(ids):]))
 | Yib-55M.pt | 636 MB | [release v0.1](https://github.com/YibStudio/Yib/releases/download/v0.1/Yib-55M.pt) — state_dict + step + cfg (SFT4 step 800) |
 | tokenizer.json | 633 KB | ByteLevel BPE, vocab 8192 |
 | model.py | 8 KB | model definition + training script |
+
+## More
+
+| file | what |
+|---|---|
+| [training-log.md](training-log.md) | full training log E0–E7: 10M → 20M → 55.6M, SFT1–SFT4, deviations and losses |
+| [use53-report.md](use53-report.md) | 53-case manual test: pass rate, per-category breakdown, 3 veto items |
+| [preflight-report.md](preflight-report.md) | pre-flight read-only check (hardware, data sources, confirmations) |
+| [cases_y1_sft4qa.json](cases_y1_sft4qa.json) | raw model outputs for the 53 cases, SFT4 |
